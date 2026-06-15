@@ -1,0 +1,31 @@
+uploads = []
+
+[[generated]]
+id = "5tsK0Tso73Z7cTH0GGdGN"
+uri = "file://artifacts/omega-dx10/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "AybEf99LibTR2HiJpi_70"
+uri = "file://artifacts/omega-dx10/assets/images/map_bg.png"
+type = "image"
+title = "generated_image"
+
+[[outputs]]
+id = "u3KQ87HhSxy3l0bvJRGR5"
+uri = "file://omega-dx10.zip"
+type = "unspecified"
+title = "OMEGA DX10 — Código-fonte atualizado"
+
+[[outputs]]
+id = "dxzAs8NAST4dvGfaORf66"
+uri = "file://omega-dx10-completo.zip"
+type = "unspecified"
+title = "OMEGA DX10 — Código-fonte completo (atualizado)"
+
+[[outputs]]
+id = "o8UiKkuqVZPJQ2Ifl4pem"
+uri = "file://artifacts/omega-dx10/assets/images/deco_house.png"
+type = "image"
+title = "Casa (deco_house.png)"
